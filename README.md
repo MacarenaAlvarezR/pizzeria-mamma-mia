@@ -1,17 +1,40 @@
-# React + Vite
+# Pizzería Mamma Mia 🍕
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Descripción
 
-Currently, two official plugins are available:
+Aplicación web desarrollada con React y Vite que simula una pizzería online. El proyecto utiliza componentes reutilizables, props y renderizado dinámico para mostrar productos, ingredientes y precios de forma interactiva.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Funcionalidades
 
-## React Compiler
+- Catálogo de pizzas.
+- Componentes reutilizables.
+- Renderizado dinámico de información.
+- Listado de ingredientes.
+- Formateo de precios.
+- Renderizado condicional de opciones de navegación.
+- Diseño responsive.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## Tecnologías utilizadas
 
-## Expanding the ESLint configuration
+- React 18
+- Vite
+- JavaScript (ES6+)
+- JSX
+- Bootstrap
+- CSS3
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# pizzeria-mamma-mia
+## Conceptos aplicados
+
+- Componentes funcionales.
+- Props.
+- Renderizado condicional.
+- Renderizado de listas.
+- Desarrollo de interfaces con React.
+- Organización modular de aplicaciones.
+
+## Instalación
+
+```bash
+npm install
+npm run dev
